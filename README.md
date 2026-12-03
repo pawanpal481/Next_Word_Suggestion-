@@ -118,7 +118,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Open the link shown in the terminal (usually `https://nextwordsuggestion.streamlit.app/`).
+Open the link : https://nextwordsuggestion.streamlit.app/
 
 ## Tech Stack
 
